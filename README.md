@@ -1,0 +1,37 @@
+# Kids-OS – Updates
+
+Hier liegen die **Updates** für Kids-OS, ein Computer-System für Kinder von 5 bis 12 Jahren.
+Das Installations-Image (ISO) gibt es hier nicht.
+
+## Wie kommen Updates auf den PC?
+
+- Jeder Kids-OS-PC schaut regelmäßig hier nach, ob es eine neue Version gibt. **Installiert wird dabei nichts.**
+- Gibt es ein Update, sehen es alle: Die Kinder bekommen auf ihrer Startseite den Hinweis
+  „Es gibt etwas Neues für Kids-OS! Sag Mama oder Papa Bescheid.“, die Eltern eine Meldung auf ihrem Desktop.
+- Installieren können nur Eltern: **Eltern-Menü → „Kids-OS aktualisieren“** (mit dem Eltern-Passwort).
+- Jedes Update ist mit dem Kids-OS-Schlüssel unterschrieben. Der PC nimmt nur Updates an, deren Unterschrift stimmt.
+
+## Älterer Kids-OS-PC ohne „Kids-OS aktualisieren“?
+
+Einmalig als Eltern am Eltern-Desktop ein Terminal öffnen und diese Zeile einfügen:
+
+```
+wget -qO- https://raw.githubusercontent.com/Ladival/Kids-OS/main/nachruesten.sh | sudo bash
+```
+
+Danach kommen alle weiteren Updates über das Eltern-Menü.
+
+## Inhalt
+
+- `update/manifest` und `update/manifest.sig` – aktuelle Version, Prüfsummen, Unterschrift
+- `update/kern-….tar.gz` – Kids-OS selbst (Programme, Seiten, Einstellungen)
+- `update/programmieren-….tar.gz` – die Block-Programmier-App für 8–12 Jahre
+- `nachruesten.sh` – rüstet die Update-Funktion auf älteren Kids-OS-PCs nach
+
+## Lizenzen
+
+Die Programmier-App ist die unveränderte Scratch-GUI 5.3.0 der Scratch Foundation
+(AGPL-3.0, Quelltext: https://github.com/scratchfoundation/scratch-gui, Version 5.3.0; Lizenztext im Paket).
+Kids-OS tauscht beim Einrichten nur die Start-Figur aus. „Scratch“ und die Scratch-Katze sind Marken der
+Scratch Foundation; Kids-OS ist kein Produkt der Scratch Foundation und verwendet weder Namen noch Logo noch Katze.
+React 16.14 (MIT-Lizenz).

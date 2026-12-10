@@ -38,6 +38,13 @@ React 16.14 (MIT-Lizenz).
 
 ## Was ist neu
 
+**1.2** – Neustart-Knopf und schnelleres Laden
+- Neuer Knopf „🔄 Neustart“ neben „Tschüss“
+- Eltern-Menü hat einen Knopf „❌ Eltern-Menü schließen“
+- Lernspiele und Programmier-App werden nach dem Start leise vorgeladen und öffnen dann schneller
+- Webseiten und Spiele: Zwischenspeicher an, Grafikkarte wird auch bei NVIDIA genutzt
+- Eltern-Menü → Grafik zeigt die erkannte Grafikkarte
+
 **1.1** – Kids-OS startet und läuft schneller
 - Grafikkarte wird genutzt, wenn sie es kann (Intel/AMD); sonst sicherer Modus. Umschalten: Eltern-Menü → Grafik
 - Lernspiele (GCompris) starten auch ohne schnelle Grafikkarte flott

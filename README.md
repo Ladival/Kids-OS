@@ -38,6 +38,12 @@ React 16.14 (MIT-Lizenz).
 
 ## Was ist neu
 
+**1.5** – Firefox für Spiele und Internet
+- Spiele (z. B. das 31er) öffnen in Firefox, bei „Gefiltertes Internet“ auch alle Webseiten
+- Firefox kommt aus der offiziellen Mozilla-Paketquelle und bekommt automatisch Sicherheits-Updates
+- Jedes Kind hat eine eigene, gesperrte Firefox-Version: Familienfilter, nur erlaubte Seiten, keine Add-ons, kein Privatmodus
+- Beim Update wird Firefox einmalig geladen (ca. 95 MB)
+
 **1.4** – Webseiten laden schneller
 - Kinderschutz-Filter fragt beide Filter-Server gleichzeitig und merkt sich geprüfte Seiten 7 Tage
 

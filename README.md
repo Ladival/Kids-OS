@@ -35,3 +35,12 @@ Die Programmier-App ist die unveränderte Scratch-GUI 5.3.0 der Scratch Foundati
 Kids-OS tauscht beim Einrichten nur die Start-Figur aus. „Scratch“ und die Scratch-Katze sind Marken der
 Scratch Foundation; Kids-OS ist kein Produkt der Scratch Foundation und verwendet weder Namen noch Logo noch Katze.
 React 16.14 (MIT-Lizenz).
+
+## Was ist neu
+
+**1.1** – Kids-OS startet und läuft schneller
+- Grafikkarte wird genutzt, wenn sie es kann (Intel/AMD); sonst sicherer Modus. Umschalten: Eltern-Menü → Grafik
+- Lernspiele (GCompris) starten auch ohne schnelle Grafikkarte flott
+- Unnötige Hintergrund-Dienste aus, Ubuntu-Updates laufen erst später und ganz leise im Hintergrund
+- Komprimierter Arbeitsspeicher (zram), weniger Speicherverbrauch
+- Kleineres Update: die Programmier-App wird nicht noch einmal geladen

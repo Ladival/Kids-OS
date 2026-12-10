@@ -38,6 +38,12 @@ React 16.14 (MIT-Lizenz).
 
 ## Was ist neu
 
+**1.3** – Neustart-Knopf repariert, Grafik für alle gängigen Karten
+- „🔄 Neustart“ startet den PC wirklich neu (vorher lief nach dem Update noch der alte Startbildschirm)
+- Nach jedem Update lädt sich der Startbildschirm selbst neu, Neues gilt sofort
+- Automatisch passend: Intel und AMD mit voller Grafikbeschleunigung, NVIDIA beschleunigt, sonst sicherer Modus
+- Prozessor auf „flott“ (am Laptop-Akku sparsamer)
+
 **1.2** – Neustart-Knopf und schnelleres Laden
 - Neuer Knopf „🔄 Neustart“ neben „Tschüss“
 - Eltern-Menü hat einen Knopf „❌ Eltern-Menü schließen“

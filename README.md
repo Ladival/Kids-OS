@@ -38,6 +38,9 @@ React 16.14 (MIT-Lizenz).
 
 ## Was ist neu
 
+**1.4** – Webseiten laden schneller
+- Kinderschutz-Filter fragt beide Filter-Server gleichzeitig und merkt sich geprüfte Seiten 7 Tage
+
 **1.3** – Neustart-Knopf repariert, Grafik für alle gängigen Karten
 - „🔄 Neustart“ startet den PC wirklich neu (vorher lief nach dem Update noch der alte Startbildschirm)
 - Nach jedem Update lädt sich der Startbildschirm selbst neu, Neues gilt sofort

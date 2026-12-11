@@ -38,6 +38,11 @@ React 16.14 (MIT-Lizenz).
 
 ## Was ist neu
 
+**1.6** – Zeit verlängern, wenn sie abgelaufen ist
+- Ist die Bildschirmzeit um (auch direkt nach dem Einschalten), zeigt Kids-OS „Zeit ist um“ statt abzumelden
+- Dort: „Eltern: mehr Zeit geben“ mit Eltern-Passwort (15 Min. bis 2 Std., auch nach der erlaubten Uhrzeit, gilt nur für heute)
+- Eltern-Menü: neuer Eintrag „Heute mehr Zeit geben“, nur noch ein Knopf zum Schließen
+
 **1.5** – Firefox für Spiele und Internet
 - Spiele (z. B. das 31er) öffnen in Firefox, bei „Gefiltertes Internet“ auch alle Webseiten
 - Firefox kommt aus der offiziellen Mozilla-Paketquelle und bekommt automatisch Sicherheits-Updates

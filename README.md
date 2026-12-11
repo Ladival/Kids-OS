@@ -38,6 +38,11 @@ React 16.14 (MIT-Lizenz).
 
 ## Was ist neu
 
+**1.7** – Videos und ganzes Internet in Firefox
+- Alle Internetseiten öffnen jetzt in Firefox (nicht nur Spiele) – mit derselben Kindersicherung
+- Videos z. B. bei KiKA spielen jetzt ab (Video-Bausteine wie H.264 werden mitinstalliert)
+- Hinweis: Im Modus „Nur freigegebene Seiten“ werden eingebettete Inhalte von anderen Adressen blockiert; die Adresse kann im Eltern-Menü freigegeben werden
+
 **1.6** – Zeit verlängern, wenn sie abgelaufen ist
 - Ist die Bildschirmzeit um (auch direkt nach dem Einschalten), zeigt Kids-OS „Zeit ist um“ statt abzumelden
 - Dort: „Eltern: mehr Zeit geben“ mit Eltern-Passwort (15 Min. bis 2 Std., auch nach der erlaubten Uhrzeit, gilt nur für heute)

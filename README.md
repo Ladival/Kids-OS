@@ -38,6 +38,11 @@ React 16.14 (MIT-Lizenz).
 
 ## Was ist neu
 
+**1.9** – Passwort-Abfrage im Kids-OS-Look
+- Das Fenster für das Eltern-Passwort (vor dem Eltern-Menü, bei „mehr Zeit geben“ und am Eltern-Desktop) hat jetzt das Kids-OS-Design statt des Linux-Fensters
+- Falsches Passwort: freundlicher Hinweis, gleich noch einmal versuchen; mit 👁️ lässt sich das Passwort zum Prüfen anzeigen
+- Gilt ab dem nächsten Anmelden. Falls etwas fehlt, kommt automatisch wieder das alte Fenster
+
 **1.8** – Eltern-Menü im Kids-OS-Look
 - Das Eltern-Menü sieht nicht mehr wie ein Linux-Programm aus: bunte Kacheln, sortiert nach Kinder, Zeit, Internet und Computer
 - Alle Fenster darin (Fragen, Auswahl, Eingaben) haben das Kids-OS-Design

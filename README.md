@@ -38,6 +38,13 @@ React 16.14 (MIT-Lizenz).
 
 ## Was ist neu
 
+**1.8** – Eltern-Menü im Kids-OS-Look
+- Das Eltern-Menü sieht nicht mehr wie ein Linux-Programm aus: bunte Kacheln, sortiert nach Kinder, Zeit, Internet und Computer
+- Alle Fenster darin (Fragen, Auswahl, Eingaben) haben das Kids-OS-Design
+- Kind anlegen in einem Schritt (Name, Alter, mit oder ohne Passwort), Zeitlimit mit + und − statt Eintippen
+- Webseiten bearbeiten als übersichtliche Liste mit „Seite hinzufügen“ und Papierkorb statt Textdatei
+- Neues Update wird im Menü mit „NEU“ markiert
+
 **1.7** – Videos und ganzes Internet in Firefox
 - Alle Internetseiten öffnen jetzt in Firefox (nicht nur Spiele) – mit derselben Kindersicherung
 - Videos z. B. bei KiKA spielen jetzt ab (Video-Bausteine wie H.264 werden mitinstalliert)

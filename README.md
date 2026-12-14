@@ -41,6 +41,16 @@ Piper (MIT-Lizenz) mit den Stimmen „Kerstin“ (Deutsch) und „Kathleen“ (E
 
 ## Was ist neu
 
+**1.14** – Kindersicherung dichter gemacht (Sicherheits-Update)
+- Kinder bekommen immer die Kids-OS-Oberfläche, auch wenn am Anmeldebildschirm eine andere Sitzung (z. B. „Xubuntu“) gewählt wird
+- Kinder können sich nicht mehr an der Text-Konsole (Strg+Alt+F3) anmelden; dort gab es eine Befehlszeile ohne Zeitlimit
+- Den normalen Firefox der Eltern (ohne Filter) können Kinder nicht mehr starten, nur ihre eigene gesperrte Version
+- Firefox der Kinder: Proxy-Einstellungen gesperrt (damit ließ sich der Familienfilter umgehen)
+- Kein „Wiederherstellungsmodus“ mehr im versteckten Startmenü (öffnete ohne Passwort eine Befehlszeile mit allen Rechten)
+- „Eltern-Passwort ändern“ ändert nie mehr aus Versehen das Passwort eines Kindes (bei PCs ohne Konto „eltern“)
+- Updates: ältere Versionen werden nicht installiert; entpackte Dateien gehören immer dem System
+- Vorlesen mit der Ersatz-Stimme: Sätze, die mit „-“ beginnen, werden richtig vorgelesen
+
 **1.13** – Mehr Lernspiele für 8 bis 12 Jahre
 - Neues Fach **🔬 Wissen**: Tiergruppen, Unser Körper, Planeten und Weltall, Länder und Erdteile
 - Zahlen: Römische Zahlen, Große Zahlen bis 1 Million

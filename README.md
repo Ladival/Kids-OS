@@ -36,7 +36,15 @@ Kids-OS tauscht beim Einrichten nur die Start-Figur aus. „Scratch“ und die S
 Scratch Foundation; Kids-OS ist kein Produkt der Scratch Foundation und verwendet weder Namen noch Logo noch Katze.
 React 16.14 (MIT-Lizenz).
 
+Die Vorlese-Stimme lädt jeder PC beim Update direkt von https://github.com/rhasspy/piper (Releases, mit Prüfsumme):
+Piper (MIT-Lizenz) mit den Stimmen „Kerstin“ (Deutsch) und „Kathleen“ (Englisch), beide CC0.
+
 ## Was ist neu
+
+**1.12** – Freundlichere Vorlese-Stimme
+- Beim Lernen und in den Spielen liest jetzt eine natürliche, kindlich-freundliche Stimme vor statt der Roboter-Stimme
+- Deutsch und Englisch, funktioniert ohne Internet; schon einmal gesagte Sätze kommen sofort
+- Beim Update wird die Stimme einmalig geladen (ca. 140 MB). Ohne Internet bleibt die alte Stimme, bis zum nächsten Update
 
 **1.11** – Wer ist am Computer?
 - Neuer Anmeldebildschirm im Kids-OS-Look: **„Wer ist am Computer?“** – jedes Kind tippt auf sein Tier-Bild und ist drin (mit Passwort: freundliche Passwort-Frage)

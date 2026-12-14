@@ -38,6 +38,12 @@ React 16.14 (MIT-Lizenz).
 
 ## Was ist neu
 
+**1.10** – Mehr Spiele
+- Neue Kachel **🎲 Spiele** auf der Startseite (offline, für alle Kinder): Memory (6, 8 oder 12 Paare), Drei gewinnt (gegen den Roboter oder zu zweit), Ballons platzen (auch: Zahlen der Reihe nach) und Farben merken
+- **Lernen** hat drei neue Fächer: 🕒 Uhr (volle Stunden bis auf 5 Minuten genau), 🧠 Knobeln (Muster, Was passt nicht?, Zahlenreihen, Bilder-Rätsel) und 🌍 Welt & Natur (Tierlaute, Wo lebt das Tier?, Tage/Monate/Jahreszeiten, Hauptstädte)
+- Neue Stufen: Mathe „Verdoppeln und Halbieren“, Deutsch „Was reimt sich?“ und „Mehrzahl“
+- Stufen werden nach Alter sortiert angezeigt; auch in den Spielen gibt es Sterne
+
 **1.9** – Passwort-Abfrage im Kids-OS-Look
 - Das Fenster für das Eltern-Passwort (vor dem Eltern-Menü, bei „mehr Zeit geben“ und am Eltern-Desktop) hat jetzt das Kids-OS-Design statt des Linux-Fensters
 - Falsches Passwort: freundlicher Hinweis, gleich noch einmal versuchen; mit 👁️ lässt sich das Passwort zum Prüfen anzeigen

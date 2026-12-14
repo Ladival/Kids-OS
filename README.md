@@ -41,6 +41,15 @@ Piper (MIT-Lizenz) mit den Stimmen „Kerstin“ (Deutsch) und „Kathleen“ (E
 
 ## Was ist neu
 
+**1.13** – Mehr Lernspiele für 8 bis 12 Jahre
+- Neues Fach **🔬 Wissen**: Tiergruppen, Unser Körper, Planeten und Weltall, Länder und Erdteile
+- Zahlen: Römische Zahlen, Große Zahlen bis 1 Million
+- Mathe: Brüche, Geld und Maßeinheiten
+- Deutsch: Vergangenheit, Richtig geschrieben?, Gegenteile (ab 7)
+- Englisch: Kleine Sätze, Tage und Monate
+- Uhr: Mit Zeit rechnen (Uhrzeit später, wie lange dauert es?)
+- Bei vielen Stufen zeigt die Auswahl zwei Spalten
+
 **1.12** – Freundlichere Vorlese-Stimme
 - Beim Lernen und in den Spielen liest jetzt eine natürliche, kindlich-freundliche Stimme vor statt der Roboter-Stimme
 - Deutsch und Englisch, funktioniert ohne Internet; schon einmal gesagte Sätze kommen sofort

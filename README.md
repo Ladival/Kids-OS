@@ -38,6 +38,14 @@ React 16.14 (MIT-Lizenz).
 
 ## Was ist neu
 
+**1.11** – Wer ist am Computer?
+- Neuer Anmeldebildschirm im Kids-OS-Look: **„Wer ist am Computer?“** – jedes Kind tippt auf sein Tier-Bild und ist drin (mit Passwort: freundliche Passwort-Frage)
+- Eltern melden sich dort über **🔒 Eltern** an; Ausschalten und Neustart gibt es auch
+- Neuer Knopf **👫 Kind wechseln** auf der Startseite (und bei „Zeit ist um“), sobald es mehr als ein Kind gibt: abmelden, und das nächste Kind wählt sich
+- Eltern-Menü: **Name und Bild** – für jedes Kind ein Tier aussuchen; **Beim Einschalten** → „Fragen: Wer ist am Computer?“ oder direkt in Kids-OS von einem Kind
+- Wird ein zweites Kind angelegt, fragt das Eltern-Menü, ob beim Einschalten gefragt werden soll
+- Beim Update wird einmalig ein kleines Paket für den Anmeldebildschirm geladen. Klappt etwas nicht, kommt automatisch der bisherige Anmeldebildschirm
+
 **1.10** – Mehr Spiele
 - Neue Kachel **🎲 Spiele** auf der Startseite (offline, für alle Kinder): Memory (6, 8 oder 12 Paare), Drei gewinnt (gegen den Roboter oder zu zweit), Ballons platzen (auch: Zahlen der Reihe nach) und Farben merken
 - **Lernen** hat drei neue Fächer: 🕒 Uhr (volle Stunden bis auf 5 Minuten genau), 🧠 Knobeln (Muster, Was passt nicht?, Zahlenreihen, Bilder-Rätsel) und 🌍 Welt & Natur (Tierlaute, Wo lebt das Tier?, Tage/Monate/Jahreszeiten, Hauptstädte)

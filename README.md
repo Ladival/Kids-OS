@@ -41,6 +41,10 @@ Piper (MIT-Lizenz) mit den Stimmen „Thorsten“ (Deutsch, von https://huggingf
 
 ## Was ist neu
 
+**1.18** – Kugelflitzer rollt von unten nach oben
+- Die Bahn läuft jetzt senkrecht: Flitzi rollt von unten nach oben, lenken mit ← → oder den Knöpfen unten
+- Sonst alles wie in 1.17: 10 Level, Musik, Bestenliste, Stimme „Thorsten“
+
 **1.17** – Kugelflitzer mit 10 Leveln und Musik, neue klare Vorlese-Stimme
 - Kugelflitzer: Die Bahn läuft jetzt waagerecht von links nach rechts (Ansicht von oben); lenken mit ↑ ↓ oder den Knöpfen links. Flitzi muss auf der Bahn bleiben
 - 10 Level, jedes schwerer: Blumenwiese, Sonnenstrand, Bauernhof, Eiswelt (rutschig), Dschungel, Süßigkeitenland, Unterwasser, Wüste, Vulkan, Sternenhimmel

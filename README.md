@@ -41,6 +41,13 @@ Piper (MIT-Lizenz) mit den Stimmen „Kerstin“ (Deutsch) und „Kathleen“ (E
 
 ## Was ist neu
 
+**1.17** – Kugelflitzer: von oben, 8 Level, mit Musik
+- Die Bahn läuft jetzt senkrecht von oben nach unten (Ansicht von oben); Flitzi muss auf der Bahn bleiben
+- 8 Level: Blumenwiese, Sonnenstrand, Eiswelt (rutschig), Dschungel, Süßigkeitenland, Unterwasser, Vulkan, Sternenhimmel
+- Neu: enge Stellen, wandernde Hindernisse, Löcher; nach jedem Level gibt es ein Herz zurück
+- „Gemütlich“ mit Geländer, „Flott“ ohne (wer runterrollt, verliert ein Herz)
+- Eigene Hintergrundmusik, die mit jedem Level schneller wird; Musik-Knopf zum Ausschalten
+
 **1.16** – Neues Spiel: Kugelflitzer
 - Unter „Spiele“: Flitzi, die kleine Kugel, rollt über eine kurvige Bahn. Mit den Pfeiltasten (oder den Knöpfen am Bildschirm) lenken, Hindernissen und Löchern ausweichen, Sterne sammeln
 - 3 Level (Blumenwiese, Sonnenstrand, Sternenhimmel), jedes schneller als das davor

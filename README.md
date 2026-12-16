@@ -41,6 +41,12 @@ Piper (MIT-Lizenz) mit den Stimmen „Kerstin“ (Deutsch) und „Kathleen“ (E
 
 ## Was ist neu
 
+**1.16** – Neues Spiel: Kugelflitzer
+- Unter „Spiele“: Flitzi, die kleine Kugel, rollt über eine kurvige Bahn. Mit den Pfeiltasten (oder den Knöpfen am Bildschirm) lenken, Hindernissen und Löchern ausweichen, Sterne sammeln
+- 3 Level (Blumenwiese, Sonnenstrand, Sternenhimmel), jedes schneller als das davor
+- Zwei Tempi: „Gemütlich“ (5 bis 8 Jahre, 5 Herzen) und „Flott“ (8 bis 12 Jahre, 3 Herzen)
+- Bestenliste mit Name und Punkten (die besten 10 je Tempo), gespeichert auf dem PC
+
 **1.15** – Update hängt nicht mehr an der Vorlese-Stimme
 - Die Vorlese-Stimme (ca. 140 MB) wird jetzt im Hintergrund geladen; das Update im Eltern-Menü ist schnell fertig
 - Abgebrochene Downloads werden fortgesetzt statt neu begonnen, höchstens 20 Minuten am Stück; klappt es nicht, versucht Kids-OS es beim nächsten Update-Check (alle 6 Stunden) wieder

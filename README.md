@@ -37,9 +37,17 @@ Scratch Foundation; Kids-OS ist kein Produkt der Scratch Foundation und verwende
 React 16.14 (MIT-Lizenz).
 
 Die Vorlese-Stimme lädt jeder PC nach dem Update im Hintergrund direkt von https://github.com/rhasspy/piper (Releases, mit Prüfsumme):
-Piper (MIT-Lizenz) mit den Stimmen „Kerstin“ (Deutsch) und „Kathleen“ (Englisch), beide CC0.
+Piper (MIT-Lizenz) mit den Stimmen „Thorsten“ (Deutsch, von https://huggingface.co/rhasspy/piper-voices) und „Kathleen“ (Englisch), beide CC0.
 
 ## Was ist neu
+
+**1.17** – Kugelflitzer mit 10 Leveln und Musik, neue klare Vorlese-Stimme
+- Kugelflitzer: Die Bahn läuft jetzt waagerecht von links nach rechts (Ansicht von oben); lenken mit ↑ ↓ oder den Knöpfen links. Flitzi muss auf der Bahn bleiben
+- 10 Level, jedes schwerer: Blumenwiese, Sonnenstrand, Bauernhof, Eiswelt (rutschig), Dschungel, Süßigkeitenland, Unterwasser, Wüste, Vulkan, Sternenhimmel
+- Enge Stellen, wandernde Hindernisse, Löcher; nach jedem Level gibt es ein Herz zurück
+- „Gemütlich“ mit Geländer, „Flott“ ohne (wer runterrollt, verliert ein Herz)
+- Eigene Hintergrundmusik, die mit jedem Level schneller wird; Musik-Knopf zum Ausschalten
+- Neue Vorlese-Stimme „Thorsten“ (Piper, mittlere Qualität, CC0): viel klarer und natürlicher statt Roboter-Klang. Sie wird nach dem Update im Hintergrund geladen (ca. 63 MB von huggingface.co, mit Prüfsumme); bis dahin liest die alte Stimme vor
 
 **1.16** – Neues Spiel: Kugelflitzer
 - Unter „Spiele“: Flitzi, die kleine Kugel, rollt über eine kurvige Bahn. Mit den Pfeiltasten (oder den Knöpfen am Bildschirm) lenken, Hindernissen und Löchern ausweichen, Sterne sammeln
